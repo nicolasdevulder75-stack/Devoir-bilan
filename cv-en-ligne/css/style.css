@@ -1,0 +1,357 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Import des polices */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-Regular.woff2') format('woff2'),
+       url('../fonts/Raleway-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-Bold.woff2') format('woff2'),
+       url('../fonts/Raleway-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('../fonts/Raleway-Italic.woff2') format('woff2'),
+       url('../fonts/Raleway-Italic.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+}
+
+body {
+  font-family: 'Raleway', Arial, sans-serif;
+  font-size: 1rem;
+  background: #f5f5f5;
+  color: #333;
+  padding: 20px;
+}
+
+/* Titres en Lato */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lato', sans-serif;
+}
+
+/* Cacher les <hr> */
+hr {
+  display: none;
+}
+
+/* Largeur principale - 1160px centrée */
+.site-wrapper {
+  width: 1160px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* -----------------------------------
+   HEADER
+----------------------------------- */
+.site-header {
+  background: #17abb3;
+  color: white;
+  padding: 2.5rem;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* Photo de profil */
+.photo-profile a {
+  display: block;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 5px solid white;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+.photo-profile a:hover {
+  transform: scale(1.05);
+}
+
+.photo-profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Informations header */
+.header-info {
+  flex: 1;
+  text-align: center;
+}
+
+.header-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.header-info h2 {
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+/* Contact */
+.contact-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.contact-list a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.contact-list a:hover {
+  opacity: 0.8;
+}
+
+/* -----------------------------------
+   MAIN - Flexbox
+----------------------------------- */
+.site-main {
+  display: flex;
+  gap: 0;
+  min-height: 500px;
+}
+
+/* -----------------------------------
+   SIDEBAR (gauche) - encadrée du header au footer
+----------------------------------- */
+.sidebar {
+  width: 300px;
+  flex-shrink: 0;
+  background: #e8e8e8;
+  padding: 2rem 1.5rem;
+}
+
+/* TITRES SIDEBAR */
+.sidebar h3 {
+  color: #17abb3;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.sidebar section:first-child h3 {
+  margin-top: 0;
+}
+
+/* LISTES */
+.sidebar ul {
+  list-style: none;
+  margin-bottom: 0;
+}
+
+.sidebar li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Compétences avec étoiles après le texte */
+.skills li {
+  display: block;
+}
+
+.skills .skills-html::after {
+  content: " ★★★★☆";
+  color: #17abb3;
+  margin-left: 0.5rem;
+}
+
+.skills .skills-css::after {
+  content: " ★★★☆☆";
+  color: #17abb3;
+  margin-left: 0.5rem;
+}
+
+.skills .skills-js::after {
+  content: " ☆☆☆☆☆";
+  color: #17abb3;
+  margin-left: 0.5rem;
+}
+
+.skills .skills-php::after {
+  content: " ☆☆☆☆☆";
+  color: #17abb3;
+  margin-left: 0.5rem;
+}
+
+/* Langues */
+.languages li {
+  line-height: 1.8;
+}
+
+/* Qualités - avec puces carrées turquoise */
+.qualities li {
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.qualities li::before {
+  content: "■";
+  position: absolute;
+  left: 0;
+  color: #17abb3;
+  font-size: 0.8rem;
+}
+
+/* Centres d'intérêt */
+.interest li {
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.interest li::before {
+  content: "■";
+  position: absolute;
+  left: 0;
+  color: #17abb3;
+  font-size: 0.8rem;
+}
+
+/* -----------------------------------
+   CONTENU PRINCIPAL (droite)
+----------------------------------- */
+.content {
+  flex: 1;
+  padding: 2rem;
+  background: white;
+}
+
+.content h3 {
+  color: #17abb3;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.content article:first-child h3 {
+  margin-top: 0;
+}
+
+.content article {
+  margin-bottom: 2rem;
+}
+
+/* Texte du profil - indenté et justifié */
+.lead {
+  text-align: justify;
+  text-indent: 2rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* -----------------------------------
+   ITEMS (formations, stages, expériences)
+----------------------------------- */
+.item {
+  position: relative;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+/* Effet au survol */
+.item:hover {
+  background: #e3e3e3;
+  border-left-color: #17abb3;
+}
+
+/* Titre de l'item */
+.item h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+/* Paragraphe contenant le sous-titre et la date */
+.item p {
+  font-size: 0.875rem;
+  color: #666;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* Date - à droite */
+.date {
+  float: right;
+  font-size: 0.875rem;
+  color: #17abb3;
+  font-weight: 500;
+  font-style: normal;
+  margin-left: 1rem;
+}
+
+/* -----------------------------------
+   FOOTER
+----------------------------------- */
+.site-footer {
+  background: #17abb3;
+  padding: 1.5rem;
+  text-align: center;
+  color: white;
+}
+
+/* Réseaux sociaux */
+.socials {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.socials a {
+  display: inline-block;
+  transition: opacity 0.3s ease;
+}
+
+.socials a:hover {
+  opacity: 0.7;
+}
+
+.socials img {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0) invert(1);
+}
+
+/* Date de mise à jour */
+.updated {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
